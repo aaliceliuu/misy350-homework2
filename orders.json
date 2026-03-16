@@ -1,0 +1,10 @@
+[
+    {
+        "order_id": 1,
+        "customer": "Alice Liu",
+        "item": "Latte",
+        "quantity": 2,
+        "total": 8.0,
+        "status": "Cancelled"
+    }
+]
